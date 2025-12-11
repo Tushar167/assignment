@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+PyJWT
+mongoengine
+pydantic
+pydantic[email]
+email-validator
+python-dotenv
+pymongo
+google-auth
